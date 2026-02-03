@@ -1,5 +1,6 @@
 import { motion } from "framer-motion";
 import { cn } from "@/lib/utils";
+import vipMinister from "@/assets/images/vip-minister.jpg";
 import img1 from "@/assets/images/vip-moments-1.jpg";
 import img2 from "@/assets/images/vip-moments-2.jpg";
 import img3 from "@/assets/images/gallery-food.jpg";
@@ -10,6 +11,12 @@ import img6 from "@/assets/images/vip-moments-minister-2.jpg";
 import img7 from "@/assets/images/vip-moments-serving.jpg";
 
 const vipMoments = [
+  {
+    title: "Agriculture Minister",
+    description: "Honored to host the Agriculture Minister, providing a royal dining experience that reflects our commitment to excellence.",
+    image: vipMinister,
+    large: true,
+  },
   {
     title: "Serving Ministers & Chief Minister",
     description: "A prestigious honor to serve the leadership of our state and nation at the highest level.",
