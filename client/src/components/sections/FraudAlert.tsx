@@ -16,7 +16,7 @@ export function FraudAlert() {
               <img 
                 src={ceoImg} 
                 alt="CEO Raghuwanshi Caters" 
-                className="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700"
+                className="w-full h-full object-cover transition-all duration-700"
               />
               <div className="absolute bottom-0 left-0 w-full p-6 bg-gradient-to-t from-black/80 to-transparent text-white">
                 <p className="font-serif text-xl font-bold">Mr. Raghuwanshi</p>
