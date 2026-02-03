@@ -15,6 +15,9 @@ import {
 import { useToast } from "@/hooks/use-toast";
 import { Phone, Mail, MapPin } from "lucide-react";
 
+import { useMutation } from "@tanstack/react-query";
+import { apiRequest } from "@/lib/queryClient";
+
 const formSchema = z.object({
   name: z.string().min(2, {
     message: "Name must be at least 2 characters.",
@@ -24,6 +27,9 @@ const formSchema = z.object({
   }),
   date: z.string().min(1, {
     message: "Please select a tentative date.",
+  }),
+  guestCount: z.string().min(1, {
+    message: "Please enter estimated guest count.",
   }),
   message: z.string().optional(),
 });
@@ -36,16 +42,37 @@ export function Contact() {
       name: "",
       phone: "",
       date: "",
+      guestCount: "",
       message: "",
     },
   });
 
+  const mutation = useMutation({
+    mutationFn: async (values: z.infer<typeof formSchema>) => {
+      const res = await apiRequest("POST", "/api/inquiries", {
+        ...values,
+        eventDate: values.date,
+      });
+      return res.json();
+    },
+    onSuccess: () => {
+      toast({
+        title: "Inquiry Sent",
+        description: "We will contact you shortly to discuss your royal celebration.",
+      });
+      form.reset();
+    },
+    onError: (error: Error) => {
+      toast({
+        title: "Error",
+        description: error.message || "Failed to send inquiry. Please call us directly.",
+        variant: "destructive",
+      });
+    },
+  });
+
   function onSubmit(values: z.infer<typeof formSchema>) {
-    toast({
-      title: "Inquiry Sent",
-      description: "We will contact you shortly to discuss your royal celebration.",
-    });
-    console.log(values);
+    mutation.mutate(values);
   }
 
   return (
@@ -139,6 +166,20 @@ export function Contact() {
 
                 <FormField
                   control={form.control}
+                  name="guestCount"
+                  render={({ field }) => (
+                    <FormItem>
+                      <FormLabel className="uppercase text-xs tracking-widest text-muted-foreground">Approx Guests</FormLabel>
+                      <FormControl>
+                        <Input placeholder="e.g. 500" {...field} className="bg-muted/20 border-border/50 focus:border-gold rounded-none h-12" />
+                      </FormControl>
+                      <FormMessage />
+                    </FormItem>
+                  )}
+                />
+
+                <FormField
+                  control={form.control}
                   name="message"
                   render={({ field }) => (
                     <FormItem>
@@ -154,8 +195,12 @@ export function Contact() {
                     </FormItem>
                   )}
                 />
-                <Button type="submit" className="w-full bg-primary hover:bg-primary/90 text-white h-14 uppercase tracking-widest text-sm rounded-none">
-                  Request Callback
+                <Button 
+                  type="submit" 
+                  disabled={mutation.isPending}
+                  className="w-full bg-primary hover:bg-primary/90 text-white h-14 uppercase tracking-widest text-sm rounded-none"
+                >
+                  {mutation.isPending ? "Sending..." : "Request Callback"}
                 </Button>
               </form>
             </Form>
