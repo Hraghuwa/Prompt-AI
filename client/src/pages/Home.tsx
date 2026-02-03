@@ -8,6 +8,7 @@ import { Gallery } from "@/components/sections/Gallery";
 import { VipMoments } from "@/components/sections/VipMoments";
 import { Testimonials } from "@/components/sections/Testimonials";
 import { Fomo } from "@/components/sections/Fomo";
+import { FraudAlert } from "@/components/sections/FraudAlert";
 import { Contact } from "@/components/sections/Contact";
 
 export default function Home() {
@@ -22,6 +23,7 @@ export default function Home() {
         <Gallery />
         <VipMoments />
         <Testimonials />
+        <FraudAlert />
         <Fomo />
         <Contact />
       </main>
