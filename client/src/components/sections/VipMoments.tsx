@@ -4,7 +4,14 @@ import img2 from "@/assets/images/vip-moments-2.jpg";
 import img3 from "@/assets/images/gallery-food.jpg";
 import img4 from "@/assets/images/service-chef.jpg";
 
+import img5 from "@/assets/images/vip-moments-chief.jpg";
+
 const vipMoments = [
+  {
+    title: "Serving Ministers & Chief Minister",
+    description: "A prestigious honor to serve the leadership of our state and nation.",
+    image: img5,
+  },
   {
     title: "The Royal Platter",
     description: "Exquisite plating for VIP wedding guests.",
