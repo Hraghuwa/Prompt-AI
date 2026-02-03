@@ -1,0 +1,232 @@
+Below is a **production-ready, copy-paste AI prompt** you can use directly in **Lovable** or **Replit AI** to generate a **world-class luxury catering website**.
+It is written exactly the way senior developers prompt AI builders.
+
+---
+
+## 🔥 AI WEBSITE GENERATION PROMPT
+
+*(Use as-is in Lovable / Replit AI)*
+
+---
+
+**Project Type:** Premium Luxury Business Website
+**Company Name:** Raghuwanshi Caters
+**Target Audience:** Indian HNI families, luxury wedding planners, premium corporate clients
+**Tone:** Royal, elegant, emotional, premium, trust-driven
+**Primary Goal:** Immediate inquiry & booking (Call + WhatsApp)
+
+---
+
+### WEBSITE OBJECTIVE
+
+Create a world-class, high-conversion luxury catering website for **Raghuwanshi Caters**, an Indian premium catering company established in **1990**, specializing in **big-fat Indian weddings, receptions, VIP events, birthdays, and corporate functions**.
+
+The website must create **FOMO**, emotional trust, and a feeling of **prestige** so visitors feel compelled to book immediately.
+
+---
+
+### BRAND VISION
+
+**“Serving food which your guests will remember through ages.”**
+
+Food is not just catering — it is a memory, a legacy, and a statement of status.
+
+---
+
+### DESIGN DIRECTION
+
+* Visual style: **Royal Indian luxury**
+* Colors: Deep maroon / royal black / ivory with antique gold accents
+* Typography:
+
+  * Headings: Elegant serif (Playfair Display / Cormorant style)
+  * Body: Clean modern sans-serif
+* Layout: Spacious, cinematic, minimal clutter
+* Animations: Slow, subtle, premium (fade, parallax, hover zoom)
+* Mobile-first design (India-focused)
+* Sticky **WhatsApp** and **Call Now** buttons
+
+---
+
+### HERO SECTION (FULL SCREEN)
+
+* **Video background** showing:
+
+  * Grand Indian weddings
+  * Royal food setups
+  * Live food counters
+  * Chefs plating gourmet dishes
+* Dark overlay for readability
+
+**Hero Headline:**
+
+> Not just catering.
+> We create memories served on silver.
+
+**Subheadline:**
+
+> Since 1990, Raghuwanshi Caters has defined luxury weddings with unforgettable flavors, flawless service, and royal hospitality.
+
+**Primary CTAs:**
+
+* 📞 Call Now to Check Availability
+* 💬 WhatsApp for Instant Consultation
+
+**Micro-FOMO Text:**
+
+> Limited premium wedding bookings per season
+
+---
+
+### TRUST & LEGACY SECTION
+
+Display key highlights:
+
+* Serving since 1990
+* 35+ years of excellence
+* 1000+ luxury events
+* Trusted by elite families & VIP guests
+* Multi-generation clients
+
+---
+
+### ABOUT US – STORY SECTION
+
+Tell an emotional story:
+
+* Started in 1990
+* Built on belief that food creates memories
+* Decades of excellence in taste, service, and presentation
+* Known for perfection, discipline, and premium hospitality
+* Chosen by families who value reputation and legacy
+
+---
+
+### SERVICES SECTION (CARD / GRID STYLE)
+
+Include premium service cards for:
+
+* 👑 Grand Weddings
+* ✨ Wedding Receptions
+* 🎉 Birthday & Private Celebrations
+* 🏢 Corporate & Elite Events
+
+Each service should mention:
+
+* Customized menus
+* Premium ingredients
+* Live counters
+* Elegant presentation
+* Trained hospitality staff
+
+---
+
+### WHY CHOOSE US (DIFFERENTIATORS)
+
+Highlight:
+
+* Curated menus (no fixed packages)
+* Only premium-quality ingredients
+* Live chef counters & experiential dining
+* Impeccably trained service staff
+* Seamless coordination with decor & event planners
+* Zero compromise on quality
+
+---
+
+### VIP GALLERY SECTION
+
+* Masonry or grid gallery
+* Categories:
+
+  * Weddings
+  * Receptions
+  * VIP Events
+  * Live Counters
+* Hover animations with elegant borders
+* Caption:
+
+> Moments your guests will talk about for years
+
+---
+
+### SOCIAL PROOF / EMOTIONAL SECTION
+
+Include:
+
+* Client testimonials (luxury tone)
+* Statements like:
+
+  * “People still remember the food at our wedding.”
+  * “Guests still talk about the experience.”
+* Emphasize repeat clients & word-of-mouth reputation
+
+---
+
+### FOMO & SCARCITY SECTION
+
+Create urgency:
+
+> We don’t serve every wedding.
+> We serve memorable ones.
+
+Mention:
+
+* Limited premium slots per wedding season
+* Early booking recommended
+
+CTA buttons:
+
+* Check Date Availability
+* WhatsApp Our Wedding Expert
+
+---
+
+### CONTACT SECTION
+
+* Prominent phone number
+* WhatsApp integration
+* Simple inquiry form
+* Line:
+
+> Let’s craft a celebration your guests will never forget.
+
+---
+
+### FOOTER
+
+* Raghuwanshi Caters © Since 1990
+* Luxury Wedding Catering | Corporate Events | Private Celebrations
+* Social icons: Instagram, WhatsApp
+* Tagline:
+
+> Excellence is our tradition.
+
+---
+
+### TECH REQUIREMENTS
+
+* Fast loading
+* SEO optimized
+* Schema for local business
+* Image optimization
+* Accessible contrast & typography
+* Clean, production-ready code
+
+---
+
+### FINAL INSTRUCTION TO AI
+
+Build this website as **premium, elegant, emotionally persuasive, and conversion-focused**.
+The user should instantly feel **trust, luxury, and urgency to book**.
+
+---
+
+If you want next, I can:
+
+* Optimize this prompt **specifically for Lovable vs Replit**
+* Create **homepage-only MVP prompt**
+* Write **exact WhatsApp auto-reply scripts**
+* Design **luxury wedding landing page only**
+
+Just tell me.
