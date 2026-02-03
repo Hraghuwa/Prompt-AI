@@ -6,7 +6,7 @@ import { Card, CardContent, CardFooter, CardHeader } from "@/components/ui/card"
 // Images
 import decorImg from "@/assets/images/service-decor.jpg";
 import chefImg from "@/assets/images/service-chef.jpg";
-import sweetsImg from "@/assets/images/service-sweets.jpg";
+import sweetsImg from "@/assets/images/indian-desserts-hd.jpg";
 import venueImg from "@/assets/images/gallery-venue.jpg";
 
 const services = [
