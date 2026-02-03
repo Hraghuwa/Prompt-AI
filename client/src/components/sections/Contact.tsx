@@ -60,7 +60,7 @@ export function Contact() {
               <span className="italic text-primary">Your Guests Will Never Forget</span>
             </h2>
             <p className="text-muted-foreground mb-12 font-light text-lg">
-              Reach out to our wedding experts to discuss your menu, tasting sessions, and event requirements.
+              Serving the finest culinary experiences across Narmadapuram, Bhopal, and Harda. Reach out to our experts to discuss your event.
             </p>
 
             <div className="space-y-8">

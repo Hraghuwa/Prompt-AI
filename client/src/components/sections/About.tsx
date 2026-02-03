@@ -31,8 +31,8 @@ export function About() {
                 <span className="italic text-foreground"> food is not just catering; it is a memory.</span>
               </p>
               
-              <p>
-                For over three decades, we have been the silent architects of the most prestigious weddings and events, 
+            <p>
+                For over three decades, we have been the silent architects of the most prestigious weddings across <strong className="text-foreground">Narmadapuram, Bhopal, and Harda</strong>, 
                 blending authentic royal flavors with modern culinary artistry. We are not just chefs; we are curators 
                 of experiences, chosen by families who value reputation, discipline, and uncompromising quality.
               </p>
