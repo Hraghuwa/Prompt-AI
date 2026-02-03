@@ -9,14 +9,15 @@ import img4 from "@/assets/images/service-sweets.jpg";
 import img5 from "@/assets/images/gallery-couple.jpg";
 import img6 from "@/assets/images/gallery-venue.jpg";
 import img7 from "@/assets/images/gallery-food.jpg";
+import img8 from "@/assets/images/jalebi-gulab-jamun-gallery.jpg";
 
 const galleryItems = [
   { src: img5, category: "Weddings", span: "row-span-2" }, // Vertical
   { src: img3, category: "Decor", span: "col-span-1" },
   { src: img2, category: "Culinary", span: "col-span-1" },
   { src: img6, category: "Venues", span: "col-span-2" }, // Wide
-  { src: img7, category: "Live Counters", span: "col-span-1" },
-  { src: img4, category: "Desserts", span: "col-span-1" },
+  { src: img8, category: "Desserts", span: "col-span-1" },
+  { src: img4, category: "Sweets", span: "col-span-1" },
 ];
 
 export function Gallery() {
