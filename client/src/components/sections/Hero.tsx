@@ -62,7 +62,7 @@ export function Hero() {
             className="rounded-none bg-gold hover:bg-white text-black border-2 border-gold hover:border-white transition-all duration-300 min-w-[200px] text-sm tracking-widest uppercase h-14"
             asChild
           >
-             <a href="tel:+919876543210">
+             <a href="tel:+919827785001">
               <Phone className="w-4 h-4 mr-2" /> Check Availability
             </a>
           </Button>
@@ -72,7 +72,7 @@ export function Hero() {
             className="rounded-none border-white/30 text-white hover:bg-green-600 hover:border-green-600 hover:text-white transition-all duration-300 min-w-[200px] text-sm tracking-widest uppercase h-14 bg-white/5 backdrop-blur-sm"
             asChild
           >
-             <a href="https://wa.me/919876543210">
+             <a href="https://wa.me/919827785001">
               <MessageCircle className="w-4 h-4 mr-2" /> WhatsApp Inquiry
             </a>
           </Button>

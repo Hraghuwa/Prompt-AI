@@ -75,7 +75,7 @@ export function Navbar() {
             )}
             asChild
           >
-            <a href="tel:+919876543210">
+            <a href="tel:+919827785001">
               <Phone className="w-4 h-4 mr-2" /> Call Now
             </a>
           </Button>
@@ -83,7 +83,7 @@ export function Navbar() {
             className="rounded-none bg-green-600 hover:bg-green-700 text-white border-none uppercase tracking-wider text-xs px-6"
             asChild
           >
-            <a href="https://wa.me/919876543210" target="_blank" rel="noopener noreferrer">
+            <a href="https://wa.me/919827785001" target="_blank" rel="noopener noreferrer">
               <MessageCircle className="w-4 h-4 mr-2" /> WhatsApp
             </a>
           </Button>
@@ -114,10 +114,10 @@ export function Navbar() {
                 ))}
                 <div className="flex flex-col gap-4 w-full px-8 mt-8">
                   <Button className="w-full bg-primary hover:bg-primary/90 text-white" asChild>
-                    <a href="tel:+919876543210"><Phone className="w-4 h-4 mr-2" /> Call Now</a>
+                    <a href="tel:+919827785001"><Phone className="w-4 h-4 mr-2" /> Call Now</a>
                   </Button>
                   <Button className="w-full bg-green-600 hover:bg-green-700 text-white" asChild>
-                    <a href="https://wa.me/919876543210"><MessageCircle className="w-4 h-4 mr-2" /> WhatsApp</a>
+                    <a href="https://wa.me/919827785001"><MessageCircle className="w-4 h-4 mr-2" /> WhatsApp</a>
                   </Button>
                 </div>
               </div>

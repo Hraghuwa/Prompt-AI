@@ -70,18 +70,8 @@ export function Contact() {
                 </div>
                 <div>
                   <h4 className="font-serif text-xl font-bold text-foreground">Call Us</h4>
-                  <p className="text-muted-foreground">+91 98765 43210</p>
+                  <p className="text-muted-foreground">+91 98277 85001</p>
                   <p className="text-xs text-gold mt-1 uppercase tracking-widest">Available 9 AM - 9 PM</p>
-                </div>
-              </div>
-              
-              <div className="flex items-start gap-4">
-                <div className="p-3 bg-primary/5 rounded-full">
-                  <Mail className="w-6 h-6 text-primary" />
-                </div>
-                <div>
-                  <h4 className="font-serif text-xl font-bold text-foreground">Email</h4>
-                  <p className="text-muted-foreground">bookings@raghuwanshis.com</p>
                 </div>
               </div>
 

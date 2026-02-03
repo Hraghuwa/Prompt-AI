@@ -48,8 +48,7 @@ export function Footer() {
             <h3 className="font-serif text-xl text-gold">Contact Us</h3>
             <div className="space-y-4 text-white/70 font-light">
               <p>123 Luxury Lane, Heritage City, India</p>
-              <p className="text-xl text-white font-serif">+91 98765 43210</p>
-              <p>bookings@raghuwanshis.com</p>
+              <p className="text-xl text-white font-serif">+91 98277 85001</p>
             </div>
           </div>
         </div>

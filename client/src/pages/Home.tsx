@@ -5,6 +5,7 @@ import { Trust } from "@/components/sections/Trust";
 import { About } from "@/components/sections/About";
 import { Services } from "@/components/sections/Services";
 import { Gallery } from "@/components/sections/Gallery";
+import { VipMoments } from "@/components/sections/VipMoments";
 import { Testimonials } from "@/components/sections/Testimonials";
 import { Fomo } from "@/components/sections/Fomo";
 import { Contact } from "@/components/sections/Contact";
@@ -19,6 +20,7 @@ export default function Home() {
         <About />
         <Services />
         <Gallery />
+        <VipMoments />
         <Testimonials />
         <Fomo />
         <Contact />

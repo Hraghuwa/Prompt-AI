@@ -71,11 +71,6 @@ export function Services() {
                     {service.description}
                   </p>
                 </CardContent>
-                <CardFooter>
-                  <Button variant="link" className="p-0 text-gold hover:text-primary transition-colors group/btn">
-                    Learn More <ArrowRight className="w-4 h-4 ml-2 group-hover/btn:translate-x-1 transition-transform" />
-                  </Button>
-                </CardFooter>
               </Card>
             </motion.div>
           ))}

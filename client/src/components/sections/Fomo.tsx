@@ -39,7 +39,7 @@ export function Fomo() {
               className="border-white/30 text-white hover:bg-white hover:text-primary text-sm tracking-widest uppercase h-14 px-8"
               asChild
             >
-              <a href="https://wa.me/919876543210">
+              <a href="https://wa.me/919827785001">
                 <Calendar className="w-4 h-4 mr-2" /> Book Consultation
               </a>
             </Button>
