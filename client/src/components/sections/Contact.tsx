@@ -87,7 +87,7 @@ export function Contact() {
               <span className="italic text-primary">Your Guests Will Never Forget</span>
             </h2>
             <p className="text-muted-foreground mb-12 font-light text-lg">
-              Serving the finest culinary experiences across Narmadapuram, Bhopal, and Harda. Reach out to our experts to discuss your event.
+              The premier luxury catering service, Rapidly Expanding in Madhya Pradesh. Reach out to our experts to discuss your event.
             </p>
 
             <div className="space-y-8">

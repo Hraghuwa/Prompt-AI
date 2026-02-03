@@ -32,7 +32,7 @@ export function About() {
               </p>
               
             <p>
-                For over three decades, we have been the silent architects of the most prestigious weddings across <strong className="text-foreground">Narmadapuram, Bhopal, and Harda</strong>, 
+                For over three decades, we have been the silent architects of the most prestigious weddings, <strong className="text-foreground uppercase tracking-tight">Rapidly Expanding in Madhya Pradesh</strong>, 
                 blending authentic royal flavors with modern culinary artistry. We are not just chefs; we are curators 
                 of experiences, chosen by families who value reputation, discipline, and uncompromising quality.
               </p>
@@ -45,11 +45,11 @@ export function About() {
 
             <div className="mt-12">
                <img 
-                 src="https://upload.wikimedia.org/wikipedia/commons/c/cc/Signature_sample.svg" 
-                 alt="Signature" 
-                 className="h-16 mx-auto opacity-40 invert dark:invert-0" 
+                 src="/src/assets/images/logo.jpg" 
+                 alt="Raghuwanshi Caters Logo" 
+                 className="h-24 mx-auto object-contain rounded-sm shadow-lg" 
                />
-               <p className="mt-2 text-xs uppercase tracking-widest text-muted-foreground">The Raghuwanshi Family</p>
+               <p className="mt-4 text-xs uppercase tracking-[0.3em] text-gold font-bold">The Raghuwanshi Legacy</p>
             </div>
           </motion.div>
         </div>
