@@ -81,7 +81,7 @@ export function Contact() {
                 </div>
                 <div>
                   <h4 className="font-serif text-xl font-bold text-foreground">Office</h4>
-                  <p className="text-muted-foreground">123 Luxury Lane, Heritage City, India</p>
+                  <p className="text-muted-foreground">Apna Supermarket, Rasuliya, Narmadapuram, 461001</p>
                 </div>
               </div>
             </div>

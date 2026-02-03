@@ -1,36 +1,37 @@
 import { motion } from "framer-motion";
+import { cn } from "@/lib/utils";
 import img1 from "@/assets/images/vip-moments-1.jpg";
 import img2 from "@/assets/images/vip-moments-2.jpg";
 import img3 from "@/assets/images/gallery-food.jpg";
 import img4 from "@/assets/images/service-chef.jpg";
 
-import img5 from "@/assets/images/vip-moments-chief.jpg";
+import img5 from "@/assets/images/vip-moments-chief-lg.jpg";
+import img6 from "@/assets/images/vip-moments-minister-2.jpg";
+import img7 from "@/assets/images/vip-moments-serving.jpg";
 
 const vipMoments = [
   {
     title: "Serving Ministers & Chief Minister",
-    description: "A prestigious honor to serve the leadership of our state and nation.",
+    description: "A prestigious honor to serve the leadership of our state and nation at the highest level.",
     image: img5,
+    large: true,
+  },
+  {
+    title: "Royal Hospitality",
+    description: "Personalized service for distinguished dignitaries and state guests.",
+    image: img6,
+    large: true,
+  },
+  {
+    title: "VVIP Culinary Service",
+    description: "Exquisite gourmet experiences tailored for elite gatherings.",
+    image: img7,
+    large: true,
   },
   {
     title: "The Royal Platter",
     description: "Exquisite plating for VIP wedding guests.",
     image: img1,
-  },
-  {
-    title: "Grand Dessert Spread",
-    description: "A symphony of traditional and modern sweets.",
-    image: img2,
-  },
-  {
-    title: "Signature Live Counter",
-    description: "Interactive culinary experiences at their best.",
-    image: img3,
-  },
-  {
-    title: "Master Chef Artistry",
-    description: "Precision and passion in every gourmet dish.",
-    image: img4,
   },
 ];
 
@@ -44,7 +45,7 @@ export function VipMoments() {
             VIP <span className="italic text-gold">Moments</span>
           </h2>
           <p className="text-white/60 mt-4 max-w-2xl mx-auto font-light">
-            Behind the scenes of India's most prestigious luxury events.
+            Behind the scenes of India's most prestigious luxury events and state hospitality.
           </p>
         </div>
 
@@ -52,25 +53,31 @@ export function VipMoments() {
           {vipMoments.map((moment, index) => (
             <motion.div
               key={index}
-              initial={{ opacity: 0, x: index % 2 === 0 ? -50 : 50 }}
-              whileInView={{ opacity: 1, x: 0 }}
+              initial={{ opacity: 0, y: 30 }}
+              whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.8, delay: index * 0.1 }}
-              className="flex flex-col md:flex-row gap-6 items-center"
+              className={cn(
+                "flex flex-col gap-6",
+                moment.large ? "md:col-span-2" : "md:col-span-1"
+              )}
             >
-              <div className="w-full md:w-1/2 aspect-video overflow-hidden border border-gold/30">
+              <div className={cn(
+                "w-full overflow-hidden border border-gold/30 relative group",
+                moment.large ? "aspect-[21/9]" : "aspect-video"
+              )}>
                 <img 
                   src={moment.image} 
                   alt={moment.title} 
-                  className="w-full h-full object-cover hover:scale-110 transition-transform duration-700"
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-1000"
                 />
-              </div>
-              <div className="w-full md:w-1/2 space-y-4">
-                <h3 className="font-serif text-2xl font-bold text-gold">{moment.title}</h3>
-                <p className="text-white/70 font-light leading-relaxed">
-                  {moment.description}
-                </p>
-                <div className="w-12 h-[1px] bg-gold/50" />
+                <div className="absolute inset-0 bg-black/40 group-hover:bg-black/20 transition-colors duration-500" />
+                <div className="absolute bottom-0 left-0 p-8 w-full bg-gradient-to-t from-black/80 to-transparent">
+                   <h3 className="font-serif text-3xl font-bold text-gold mb-2">{moment.title}</h3>
+                   <p className="text-white/80 font-light max-w-2xl">
+                    {moment.description}
+                  </p>
+                </div>
               </div>
             </motion.div>
           ))}
