@@ -3,21 +3,20 @@ import { useState } from "react";
 
 // Import all images
 import img1 from "@/assets/images/hero-bg.jpg";
-import img2 from "@/assets/images/service-chef.jpg";
-import img3 from "@/assets/images/service-decor.jpg";
-import img4 from "@/assets/images/service-sweets.jpg";
-import img5 from "@/assets/images/gallery-couple.jpg";
-import img6 from "@/assets/images/gallery-venue.jpg";
-import img7 from "@/assets/images/gallery-food.jpg";
-import img8 from "@/assets/images/jalebi-gulab-jamun-gallery.jpg";
+import decorImg from "@/assets/images/gallery-decor.jpg";
+import foodImg from "@/assets/images/gallery-food.jpg";
+import sweetsImg from "@/assets/images/gallery-sweets.jpg";
+import serviceImg from "@/assets/images/gallery-service.jpg";
+import hospitalityImg from "@/assets/images/gallery-hospitality.jpg";
+import entranceImg from "@/assets/images/gallery-entrance.jpg";
 
 const galleryItems = [
-  { src: img5, category: "Weddings", span: "row-span-2" }, // Vertical
-  { src: img3, category: "Decor", span: "col-span-1" },
-  { src: img2, category: "Culinary", span: "col-span-1" },
-  { src: img6, category: "Venues", span: "col-span-2" }, // Wide
-  { src: img8, category: "Desserts", span: "col-span-1" },
-  { src: img4, category: "Sweets", span: "col-span-1" },
+  { src: entranceImg, category: "Entrance", span: "row-span-2" }, // Vertical
+  { src: decorImg, category: "Decor", span: "col-span-1" },
+  { src: foodImg, category: "Culinary", span: "col-span-1" },
+  { src: hospitalityImg, category: "Hospitality", span: "col-span-2" }, // Wide
+  { src: sweetsImg, category: "Desserts", span: "col-span-1" },
+  { src: serviceImg, category: "Service", span: "col-span-1" },
 ];
 
 export function Gallery() {
