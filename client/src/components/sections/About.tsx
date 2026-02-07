@@ -1,5 +1,6 @@
 import { motion } from "framer-motion";
 import { Utensils } from "lucide-react";
+import logoImg from "@/assets/images/logo.jpg";
 
 export function About() {
   return (
@@ -44,9 +45,9 @@ export function About() {
 
             <div className="mt-12">
                <img 
-                 src="/src/assets/images/logo.jpg" 
+                 src={logoImg} 
                  alt="Raghuwanshi Caters Logo" 
-                 className="h-24 mx-auto object-contain rounded-sm shadow-lg" 
+                 className="h-28 mx-auto object-contain rounded-sm shadow-lg" 
                />
                <p className="mt-4 text-xs uppercase tracking-[0.3em] text-gold font-bold">Mr. Sunil kumar Raghuwanshi</p>
             </div>

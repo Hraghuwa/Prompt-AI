@@ -3,6 +3,7 @@ import { Button } from "@/components/ui/button";
 import { Phone, MessageCircle, Menu, X } from "lucide-react";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
 import { cn } from "@/lib/utils";
+import logoImg from "@/assets/images/logo.jpg";
 
 export function Navbar() {
   const [scrolled, setScrolled] = useState(false);
@@ -34,19 +35,22 @@ export function Navbar() {
     >
       <div className="container mx-auto px-4 flex justify-between items-center">
         {/* Logo */}
-        <a href="#" className="flex flex-col items-center group">
-          <span className={cn(
-            "font-serif text-2xl md:text-3xl font-bold tracking-wider transition-colors duration-300",
-            scrolled ? "text-primary" : "text-white"
-          )}>
-            RAGHUWANSHI
-          </span>
-          <span className={cn(
-            "text-[0.6rem] tracking-[0.3em] uppercase transition-colors duration-300",
-            scrolled ? "text-gold" : "text-white/80"
-          )}>
-            Caters • Est. 1990
-          </span>
+        <a href="#" className="flex items-center gap-3 group">
+          <img src={logoImg} alt="Raghuwanshi Caters Logo" className="h-10 md:h-12 w-auto object-contain rounded-sm" />
+          <div className="flex flex-col">
+            <span className={cn(
+              "font-serif text-xl md:text-2xl font-bold tracking-wider transition-colors duration-300",
+              scrolled ? "text-primary" : "text-white"
+            )}>
+              RAGHUWANSHI
+            </span>
+            <span className={cn(
+              "text-[0.6rem] tracking-[0.3em] uppercase transition-colors duration-300",
+              scrolled ? "text-gold" : "text-white/80"
+            )}>
+              Caters • Est. 1990
+            </span>
+          </div>
         </a>
 
         {/* Desktop Nav */}
@@ -99,7 +103,8 @@ export function Navbar() {
             </SheetTrigger>
             <SheetContent side="right" className="bg-background border-l border-gold/20">
               <div className="flex flex-col space-y-8 mt-12 items-center text-center">
-                 <div className="mb-4">
+                 <div className="mb-4 flex flex-col items-center">
+                  <img src={logoImg} alt="Raghuwanshi Caters Logo" className="h-16 w-auto object-contain rounded-sm mb-2" />
                   <span className="font-serif text-2xl font-bold text-primary">RAGHUWANSHI</span>
                   <p className="text-xs tracking-[0.3em] text-gold mt-1">CATERS</p>
                 </div>

@@ -1,5 +1,6 @@
 import { Facebook, Instagram, Twitter } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import logoImg from "@/assets/images/logo.jpg";
 
 export function Footer() {
   return (
@@ -9,6 +10,7 @@ export function Footer() {
           {/* Brand */}
           <div className="space-y-6">
             <div className="flex flex-col items-center md:items-start">
+              <img src={logoImg} alt="Raghuwanshi Caters Logo" className="h-16 w-auto object-contain rounded-sm mb-3" />
               <span className="font-serif text-3xl font-bold tracking-wider text-white">
                 RAGHUWANSHI
               </span>
