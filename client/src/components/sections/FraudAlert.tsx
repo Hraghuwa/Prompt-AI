@@ -43,7 +43,7 @@ export function FraudAlert() {
                     <ShieldCheck className="w-5 h-5 text-gold" /> Official Verification Protocol
                   </p>
                   <p className="text-sm italic">
-                    All legitimate bookings are finalized only through our CEO, Mr. Raghuwanshi. Before making any payment, ensure you have verified the booking directly with our official office or via our verified contact number.
+                    All legitimate bookings are finalized only through our CEO, Mr. Sunil kumar Raghuwanshi. Before making any payment, ensure you have verified the booking directly with our official office or via our verified contact number.
                   </p>
                 </div>
 
