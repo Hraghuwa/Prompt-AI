@@ -19,7 +19,7 @@ export function FraudAlert() {
                 className="w-full h-full object-cover transition-all duration-700"
               />
               <div className="absolute bottom-0 left-0 w-full p-6 bg-gradient-to-t from-black/80 to-transparent text-white">
-                <p className="font-serif text-xl font-bold">Mr. Raghuwanshi</p>
+                <p className="font-serif text-xl font-bold">Mr. Sunil kumar Raghuwanshi</p>
                 <p className="text-xs uppercase tracking-widest text-gold">CEO & Founder</p>
               </div>
             </div>

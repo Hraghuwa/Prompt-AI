@@ -48,7 +48,7 @@ export function About() {
                  alt="Raghuwanshi Caters Logo" 
                  className="h-24 mx-auto object-contain rounded-sm shadow-lg" 
                />
-               <p className="mt-4 text-xs uppercase tracking-[0.3em] text-gold font-bold">The Raghuwanshi Legacy</p>
+               <p className="mt-4 text-xs uppercase tracking-[0.3em] text-gold font-bold">Mr. Sunil kumar Raghuwanshi</p>
             </div>
           </motion.div>
         </div>
