@@ -36,11 +36,10 @@ export function Hero() {
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.4 }}
-          className="font-serif text-5xl md:text-8xl lg:text-9xl font-bold leading-[0.9] mb-8 max-w-5xl mx-auto uppercase tracking-tighter"
+          className="font-serif text-4xl md:text-6xl lg:text-7xl font-bold leading-tight mb-6 max-w-4xl mx-auto"
         >
-          Best Caterers <br />
-          <span className="text-gold italic font-light lowercase tracking-normal">in</span> <br />
-          Narmadapuram
+          Not just catering. <br />
+          We create memories <span className="text-gold italic font-light">served on silver.</span>
         </motion.h1>
 
         <motion.p
