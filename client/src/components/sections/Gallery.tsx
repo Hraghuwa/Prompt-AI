@@ -26,10 +26,10 @@ export function Gallery() {
         <div className="text-center mb-16">
           <span className="text-gold uppercase tracking-[0.2em] text-sm font-medium">Visual Journey</span>
           <h2 className="font-serif text-4xl md:text-5xl font-bold mt-3 text-white">
-            Moments Served on <span className="italic text-gold">Silver</span>
+            Best Wedding Catering <span className="italic text-gold">Showcase</span>
           </h2>
           <p className="text-white/60 mt-4 max-w-2xl mx-auto font-light">
-            Glimpses of the memories we've crafted for our distinguished guests.
+            Glimpses of the royal memories and exquisite gourmet experiences crafted by the premier caterers in Narmadapuram.
           </p>
         </div>
 

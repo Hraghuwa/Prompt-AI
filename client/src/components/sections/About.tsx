@@ -32,9 +32,8 @@ export function About() {
               </p>
               
             <p>
-                For over three decades, we have been the silent architects of the most prestigious weddings, <strong className="text-foreground uppercase tracking-tight">Rapidly Expanding in Madhya Pradesh</strong>, 
-                blending authentic royal flavors with modern culinary artistry. We are not just chefs; we are curators 
-                of experiences, chosen by families who value reputation, discipline, and uncompromising quality.
+                As the <strong className="text-foreground uppercase tracking-tight">Best Caterers in Narmadapuram</strong>, we have spent over three decades as the silent architects of the most prestigious weddings, 
+                blending authentic royal flavors with modern culinary artistry. We are curated by families who value reputation, discipline, and uncompromising quality in <span className="text-primary font-medium">premium wedding catering</span>.
               </p>
               
               <p>
