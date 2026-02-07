@@ -11,23 +11,23 @@ import venueImg from "@/assets/images/gallery-venue.jpg";
 
 const services = [
   {
-    title: "Grand Weddings",
-    description: "Flawless execution for the most important day of your life. From traditional feasts to modern gourmet spreads.",
+    title: "Luxury Wedding Catering",
+    description: "The best caterers in Narmadapuram for grand weddings. Flawless execution from traditional feasts to modern gourmet spreads.",
     image: venueImg,
   },
   {
     title: "Royal Receptions",
-    description: "Elegant, sophisticated, and grand. We create a culinary atmosphere that matches the grandeur of your reception.",
+    description: "Premium reception catering. We create a sophisticated atmosphere that matches the grandeur of your royal celebration.",
     image: decorImg,
   },
   {
-    title: "Corporate Elites",
-    description: "Impress your stakeholders with premium hospitality, impeccable service, and a menu that speaks of class.",
+    title: "VVIP & Corporate Events",
+    description: "High-end corporate catering and VVIP hospitality. Impress your guests with impeccable service and a class-leading menu.",
     image: chefImg,
   },
   {
     title: "Private Celebrations",
-    description: "Birthdays, anniversaries, or intimate gatherings. We bring the same level of perfection to every event.",
+    description: "Exclusive catering for intimate gatherings. We bring the same level of perfection to every special occasion.",
     image: sweetsImg,
   },
 ];

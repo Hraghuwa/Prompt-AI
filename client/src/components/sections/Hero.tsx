@@ -38,8 +38,8 @@ export function Hero() {
           transition={{ duration: 0.8, delay: 0.4 }}
           className="font-serif text-4xl md:text-6xl lg:text-7xl font-bold leading-tight mb-6 max-w-4xl mx-auto"
         >
-          Not just catering. <br />
-          We create memories <span className="text-gold italic font-light">served on silver.</span>
+          Best Caterers in <br />
+          <span className="text-gold italic font-light">Narmadapuram</span>
         </motion.h1>
 
         <motion.p
@@ -48,7 +48,7 @@ export function Hero() {
           transition={{ duration: 0.8, delay: 0.6 }}
           className="text-lg md:text-xl text-white/80 max-w-2xl mx-auto mb-10 font-light"
         >
-          Since 1990, Raghuwanshi Caters has defined luxury weddings, <span className="text-gold font-medium uppercase tracking-wider">Rapidly Expanding in Madhya Pradesh</span> with unforgettable flavors and royal hospitality.
+          Since 1990, Raghuwanshi Caters has defined premium wedding catering and VVIP hospitality, <span className="text-gold font-medium uppercase tracking-wider">Rapidly Expanding in Madhya Pradesh</span>.
         </motion.p>
 
         <motion.div
