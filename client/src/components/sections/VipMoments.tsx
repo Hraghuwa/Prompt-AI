@@ -71,22 +71,22 @@ export function VipMoments() {
             >
               <div className={cn(
                 "w-full overflow-hidden border border-gold/30 relative group shadow-2xl",
-                moment.large ? "aspect-auto min-h-[500px]" : "aspect-video"
+                moment.large ? "aspect-[4/3] md:aspect-auto md:min-h-[500px]" : "aspect-video"
               )}>
                 <img 
                   src={moment.image} 
                   alt={moment.title} 
-                  className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-1000"
+                  className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-1000"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent opacity-80 group-hover:opacity-60 transition-opacity duration-500" />
-                <div className="absolute bottom-0 left-0 p-6 md:p-12 w-full">
+                <div className="absolute bottom-0 left-0 p-4 md:p-12 w-full">
                    <motion.div
                      initial={{ opacity: 0, y: 20 }}
                      whileInView={{ opacity: 1, y: 0 }}
                      transition={{ duration: 0.5, delay: 0.2 }}
                    >
-                     <h3 className="font-serif text-3xl md:text-5xl font-bold text-gold mb-4 leading-tight">{moment.title}</h3>
-                     <p className="text-white/90 font-light text-lg md:text-xl max-w-3xl leading-relaxed">
+                     <h3 className="font-serif text-2xl md:text-5xl font-bold text-gold mb-2 md:mb-4 leading-tight">{moment.title}</h3>
+                     <p className="text-white/90 font-light text-sm md:text-xl max-w-3xl leading-relaxed">
                       {moment.description}
                     </p>
                   </motion.div>

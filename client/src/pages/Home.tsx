@@ -17,11 +17,11 @@ export default function Home() {
       <Navbar />
       <main>
         <Hero />
+        <VipMoments />
         <Trust />
         <About />
         <Services />
         <Gallery />
-        <VipMoments />
         <Testimonials />
         <FraudAlert />
         <Fomo />
