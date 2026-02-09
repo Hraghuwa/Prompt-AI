@@ -16,29 +16,34 @@ const vipMoments = [
     description: "Honored to host the Agriculture Minister, providing a royal dining experience that reflects our commitment to excellence.",
     image: vipMinister,
     large: true,
+    position: "object-top",
   },
   {
     title: "Serving Ministers & Chief Minister",
     description: "A prestigious honor to serve the leadership of our state and nation at the highest level.",
     image: img5,
     large: true,
+    position: "object-top",
   },
   {
     title: "Royal Hospitality",
     description: "Personalized service for distinguished dignitaries and state guests.",
     image: img6,
     large: true,
+    position: "object-top",
   },
   {
     title: "VVIP Culinary Service",
     description: "Exquisite gourmet experiences tailored for elite gatherings.",
     image: img7,
     large: true,
+    position: "object-center",
   },
   {
     title: "The Royal Platter",
     description: "Exquisite plating for VIP wedding guests.",
     image: img1,
+    position: "object-center",
   },
 ];
 
@@ -76,7 +81,7 @@ export function VipMoments() {
                 <img 
                   src={moment.image} 
                   alt={moment.title} 
-                  className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-1000"
+                  className={cn("w-full h-full object-cover group-hover:scale-105 transition-transform duration-1000", moment.position)}
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent opacity-80 group-hover:opacity-60 transition-opacity duration-500" />
                 <div className="absolute bottom-0 left-0 p-4 md:p-12 w-full">
