@@ -1,3 +1,4 @@
+import { useState, useCallback } from "react";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { Hero } from "@/components/sections/Hero";
@@ -10,24 +11,34 @@ import { Testimonials } from "@/components/sections/Testimonials";
 import { Fomo } from "@/components/sections/Fomo";
 import { FraudAlert } from "@/components/sections/FraudAlert";
 import { Contact } from "@/components/sections/Contact";
+import { IntroAnimation } from "@/components/sections/IntroAnimation";
 
 export default function Home() {
+  const [showIntro, setShowIntro] = useState(true);
+
+  const handleIntroComplete = useCallback(() => {
+    setShowIntro(false);
+  }, []);
+
   return (
-    <div className="min-h-screen bg-background font-sans text-foreground selection:bg-gold/30">
-      <Navbar />
-      <main>
-        <Hero />
-        <VipMoments />
-        <Trust />
-        <About />
-        <Services />
-        <Gallery />
-        <Testimonials />
-        <FraudAlert />
-        <Fomo />
-        <Contact />
-      </main>
-      <Footer />
-    </div>
+    <>
+      {showIntro && <IntroAnimation onComplete={handleIntroComplete} />}
+      <div className={`min-h-screen bg-background font-sans text-foreground selection:bg-gold/30 ${showIntro ? "overflow-hidden h-screen" : ""}`}>
+        <Navbar />
+        <main>
+          <Hero />
+          <VipMoments />
+          <Trust />
+          <About />
+          <Services />
+          <Gallery />
+          <Testimonials />
+          <FraudAlert />
+          <Fomo />
+          <Contact />
+        </main>
+        <Footer />
+      </div>
+    </>
   );
 }
