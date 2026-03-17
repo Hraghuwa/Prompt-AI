@@ -12,6 +12,7 @@ import { Fomo } from "@/components/sections/Fomo";
 import { FraudAlert } from "@/components/sections/FraudAlert";
 import { Contact } from "@/components/sections/Contact";
 import { IntroAnimation } from "@/components/sections/IntroAnimation";
+import { FloatingParticles } from "@/components/sections/FloatingParticles";
 
 export default function Home() {
   const [showIntro, setShowIntro] = useState(true);
@@ -24,6 +25,7 @@ export default function Home() {
     <>
       {showIntro && <IntroAnimation onComplete={handleIntroComplete} />}
       <div className={`min-h-screen bg-background font-sans text-foreground selection:bg-gold/30 ${showIntro ? "overflow-hidden h-screen" : ""}`}>
+        {!showIntro && <FloatingParticles />}
         <Navbar />
         <main>
           <Hero />
