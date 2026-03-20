@@ -13,6 +13,7 @@ import { FraudAlert } from "@/components/sections/FraudAlert";
 import { Contact } from "@/components/sections/Contact";
 import { IntroAnimation } from "@/components/sections/IntroAnimation";
 import { FloatingParticles } from "@/components/sections/FloatingParticles";
+import { WeddingShowcase } from "@/components/sections/WeddingShowcase";
 
 export default function Home() {
   const [showIntro, setShowIntro] = useState(true);
@@ -29,6 +30,7 @@ export default function Home() {
         <Navbar />
         <main>
           <Hero />
+          <WeddingShowcase />
           <VipMoments />
           <Trust />
           <About />
