@@ -84,14 +84,12 @@ export function WeddingShowcase() {
 
           {/* SCENE 1 — Flowers & Floral Welcome */}
           <motion.div className="absolute inset-0 z-10" style={{ opacity: scene1Opacity }}>
-            {/* Back floral layer: rose petal table (gallery-decor.jpg) */}
             <motion.img
               src={decorImg}
               alt="Wedding table with rose petals"
               className="absolute inset-0 w-full h-full object-cover"
               style={{ scale: scene1BgScale }}
             />
-            {/* Front floral layer: pink hydrangea & bokeh (service-decor.jpg) blended over */}
             <motion.img
               src={serviceDecorImg}
               alt="Wedding floral decor with pink roses and bokeh lights"
@@ -241,7 +239,7 @@ export function WeddingShowcase() {
               />
             </motion.div>
 
-            {/* Satellite food items — all 4 required Indian food assets */}
+            {/* Satellite food items */}
             <motion.div
               className="absolute"
               style={{ left: "6%", top: "16%", scale: sat0Scale, opacity: sat0Opacity }}
@@ -287,7 +285,7 @@ export function WeddingShowcase() {
               />
             </motion.div>
 
-            {/* MAIN FOOD — 3D pop-out */}
+            {/* Main food — 3D pop-out */}
             <motion.div
               className="absolute inset-0 flex items-center justify-center"
               style={{ scale: foodScale, opacity: foodOpacity }}
