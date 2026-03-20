@@ -3,10 +3,12 @@ import { Button } from "@/components/ui/button";
 import { Phone, MessageCircle } from "lucide-react";
 import { useRef, useState, useEffect } from "react";
 import entranceBg from "@/assets/images/gallery-entrance.jpg";
+import logoImg from "@/assets/images/logo.jpg";
 
-const GATE_OPEN_DELAY = 800;
-const PETAL_START_DELAY = 1100;
-const CONTENT_SHOW_DELAY = 2600;
+const GATE_OPEN_DELAY    = 800;
+const PETAL_START_DELAY  = 1100;
+const LOGO_SHOW_DELAY    = 2300;
+const CONTENT_SHOW_DELAY = 2750;
 
 const petalConfigs = [
   { x: "6%",  size: 8,  drift: 28,  dur: 4.2, delay: 0.0, color: "rgba(220,70,130,0.85)"  },
@@ -86,8 +88,9 @@ function GatePattern() {
 
 export function Hero() {
   const sectionRef = useRef<HTMLElement>(null);
-  const [gatesOpen, setGatesOpen]       = useState(false);
-  const [petalsVisible, setPetalsVisible] = useState(false);
+  const [gatesOpen, setGatesOpen]           = useState(false);
+  const [petalsVisible, setPetalsVisible]   = useState(false);
+  const [logoVisible, setLogoVisible]       = useState(false);
   const [contentVisible, setContentVisible] = useState(false);
 
   const { scrollYProgress } = useScroll({
@@ -95,20 +98,22 @@ export function Hero() {
     offset: ["start start", "end start"],
   });
 
-  const bgY           = useTransform(scrollYProgress, [0, 1], ["0%", "30%"]);
-  const bgScale       = useTransform(scrollYProgress, [0, 1], [1, 1.2]);
-  const contentY      = useTransform(scrollYProgress, [0, 1], ["0%", "40%"]);
+  const bgY            = useTransform(scrollYProgress, [0, 1], ["0%", "30%"]);
+  const bgScale        = useTransform(scrollYProgress, [0, 1], [1, 1.2]);
+  const contentY       = useTransform(scrollYProgress, [0, 1], ["0%", "40%"]);
   const contentOpacity = useTransform(scrollYProgress, [0, 0.6], [1, 0]);
   const overlayOpacity = useTransform(scrollYProgress, [0, 1], [0.5, 0.88]);
 
   useEffect(() => {
     const t1 = setTimeout(() => setGatesOpen(true), GATE_OPEN_DELAY);
     const t2 = setTimeout(() => setPetalsVisible(true), PETAL_START_DELAY);
-    const t3 = setTimeout(() => setContentVisible(true), CONTENT_SHOW_DELAY);
+    const t3 = setTimeout(() => setLogoVisible(true), LOGO_SHOW_DELAY);
+    const t4 = setTimeout(() => setContentVisible(true), CONTENT_SHOW_DELAY);
     return () => {
       clearTimeout(t1);
       clearTimeout(t2);
       clearTimeout(t3);
+      clearTimeout(t4);
     };
   }, []);
 
@@ -160,6 +165,30 @@ export function Hero() {
           />
         ))}
 
+      {/* Logo reveal — scales in from centre after gates open, before text */}
+      {logoVisible && (
+        <motion.div
+          className="absolute inset-0 z-20 flex items-center justify-center pointer-events-none"
+          style={{ y: contentY, opacity: contentOpacity }}
+        >
+          <motion.div
+            initial={{ opacity: 0, scale: 0.5 }}
+            animate={{ opacity: contentVisible ? 0 : 1, scale: 1 }}
+            transition={{ duration: 0.7, ease: "easeOut" }}
+          >
+            <img
+              src={logoImg}
+              alt="Raghuwanshi Caters Logo"
+              className="w-24 h-24 md:w-28 md:h-28 rounded-full object-cover"
+              style={{
+                border: "2px solid rgba(212,175,55,0.7)",
+                boxShadow: "0 0 40px rgba(212,175,55,0.5)",
+              }}
+            />
+          </motion.div>
+        </motion.div>
+      )}
+
       {/* Content — outer handles Y parallax, middle handles scroll-fade, inner handles mount-fade */}
       <motion.div
         className="absolute inset-0 z-20 flex items-center justify-center"
@@ -172,6 +201,24 @@ export function Hero() {
             transition={{ duration: 0.9 }}
             className="container mx-auto px-4 text-center text-white"
           >
+            {/* Logo above headline (visible inside content after mount) */}
+            <motion.div
+              initial={{ opacity: 0, scale: 0.5 }}
+              animate={{ opacity: contentVisible ? 1 : 0, scale: contentVisible ? 1 : 0.5 }}
+              transition={{ duration: 0.6, ease: "easeOut" }}
+              className="flex justify-center mb-5"
+            >
+              <img
+                src={logoImg}
+                alt="Raghuwanshi Caters Logo"
+                className="w-16 h-16 md:w-20 md:h-20 rounded-full object-cover"
+                style={{
+                  border: "2px solid rgba(212,175,55,0.6)",
+                  boxShadow: "0 0 28px rgba(212,175,55,0.4)",
+                }}
+              />
+            </motion.div>
+
             <motion.div
               initial={{ opacity: 0, y: 22 }}
               animate={{ opacity: contentVisible ? 1 : 0, y: contentVisible ? 0 : 22 }}

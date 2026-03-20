@@ -1,10 +1,10 @@
 import { motion, useScroll, useTransform } from "framer-motion";
 import { useRef } from "react";
 
-import dessertImg    from "@/assets/images/indian-desserts-hd.jpg";
-import sweetsImg     from "@/assets/images/gallery-sweets.jpg";
-import tableImg      from "@/assets/images/gallery-decor.jpg";
-import serviceSweetsImg from "@/assets/images/service-sweets.jpg";
+import dessertImg from "@/assets/images/indian-desserts-hd.jpg";
+import foodImg    from "@/assets/images/gallery-food.jpg";
+import tableImg   from "@/assets/images/gallery-decor.jpg";
+import jalobiImg  from "@/assets/images/jalebi-gulab-jamun-gallery.jpg";
 
 const dishes = [
   {
@@ -16,28 +16,28 @@ const dishes = [
     sub: "Melt-in-your-mouth gulab jamun served warm — a timeless close to every royal feast.",
   },
   {
-    img: sweetsImg,
-    alt: "Assorted Indian wedding sweets",
-    tag: "Sweet Traditions",
-    title: "Indian Wedding Sweets",
-    titleGold: "Wedding Sweets",
-    sub: "Handcrafted mithai — barfi, ladoo, and more — that celebrate every sacred moment.",
+    img: foodImg,
+    alt: "Royal Indian food spread at a wedding",
+    tag: "Royal Food Spread",
+    title: "A Feast Fit for Royalty",
+    titleGold: "Fit for Royalty",
+    sub: "An abundant spread of flavours, colours, and aromas — every dish crafted with pride since 1990.",
   },
   {
     img: tableImg,
-    alt: "Royal wedding table setting with roses",
-    tag: "Royal Table",
-    title: "Elegant Table Setting",
-    titleGold: "Table Setting",
-    sub: "Pristine white linens, fresh florals, and gleaming silverware — hospitality you can feel.",
+    alt: "Royal wedding table adorned with flowers",
+    tag: "Wedding Table",
+    title: "Where Flowers Meet Flavour",
+    titleGold: "Flowers Meet Flavour",
+    sub: "Pristine white linens, fresh rose petals, and gleaming silverware — hospitality you can feel.",
   },
   {
-    img: serviceSweetsImg,
-    alt: "Traditional Indian sweets platter",
-    tag: "Grand Finale",
-    title: "The Sweet Farewell",
-    titleGold: "Sweet Farewell",
-    sub: "No celebration is complete without our legendary sweet platters, crafted since 1990.",
+    img: jalobiImg,
+    alt: "Jalebi and Indian sweets — traditional desserts",
+    tag: "Jalebi & Indian Sweets",
+    title: "Jalebi — The Golden Spiral",
+    titleGold: "The Golden Spiral",
+    sub: "Crispy, syrup-soaked jalebi and gulab jamun — our legendary sweets that guests remember forever.",
   },
 ];
 
