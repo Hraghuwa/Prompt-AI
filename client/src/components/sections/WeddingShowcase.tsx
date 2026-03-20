@@ -6,7 +6,9 @@ import serviceDecorImg from "@/assets/images/service-decor.jpg";
 import coupleImg from "@/assets/images/gallery-couple.jpg";
 import heroBg from "@/assets/images/hero-bg.jpg";
 import dessertImg from "@/assets/images/indian-desserts-hd.jpg";
+import jalobiImg from "@/assets/images/jalebi-gulab-jamun-gallery.jpg";
 import foodImg from "@/assets/images/gallery-food.jpg";
+import sweetsImg from "@/assets/images/gallery-sweets.jpg";
 
 const petals = [
   { x: "5%",  y: "10%", size: 10, drift: 25,  dur: 4.5, delay: 0,   isGold: true  },
@@ -40,10 +42,11 @@ export function WeddingShowcase() {
     offset: ["start start", "end end"],
   });
 
-  const scene1Opacity = useTransform(scrollYProgress, [0, 0.07, 0.27, 0.37], [0, 1, 1, 0]);
-  const scene1BgScale = useTransform(scrollYProgress, [0, 0.37], [1.0, 1.18]);
-  const scene1TextY   = useTransform(scrollYProgress, [0.02, 0.12, 0.27, 0.37], [60, 0, 0, -60]);
-  const scene1TextOp  = useTransform(scrollYProgress, [0.04, 0.13, 0.27, 0.36], [0, 1, 1, 0]);
+  const scene1Opacity     = useTransform(scrollYProgress, [0, 0.07, 0.27, 0.37], [0, 1, 1, 0]);
+  const scene1BgScale     = useTransform(scrollYProgress, [0, 0.37], [1.0, 1.18]);
+  const scene1FgScale     = useTransform(scrollYProgress, [0, 0.37], [1.06, 1.22]);
+  const scene1TextY       = useTransform(scrollYProgress, [0.02, 0.12, 0.27, 0.37], [60, 0, 0, -60]);
+  const scene1TextOp      = useTransform(scrollYProgress, [0.04, 0.13, 0.27, 0.36], [0, 1, 1, 0]);
 
   const scene2Opacity = useTransform(scrollYProgress, [0.31, 0.41, 0.59, 0.69], [0, 1, 1, 0]);
   const scene2BgY     = useTransform(scrollYProgress, [0.33, 0.67], ["0%", "-10%"]);
@@ -66,6 +69,8 @@ export function WeddingShowcase() {
   const sat1Opacity = useTransform(scrollYProgress, [0.74, 0.83], [0, 1]);
   const sat2Scale   = useTransform(scrollYProgress, [0.77, 0.91], [0, 1]);
   const sat2Opacity = useTransform(scrollYProgress, [0.77, 0.86], [0, 1]);
+  const sat3Scale   = useTransform(scrollYProgress, [0.80, 0.93], [0, 1]);
+  const sat3Opacity = useTransform(scrollYProgress, [0.80, 0.89], [0, 1]);
 
   const dot1Bg = useTransform(scrollYProgress, v => v < 0.33 ? "#D4AF37" : "transparent");
   const dot2Bg = useTransform(scrollYProgress, v => v >= 0.33 && v < 0.67 ? "#D4AF37" : "transparent");
@@ -79,11 +84,19 @@ export function WeddingShowcase() {
 
           {/* SCENE 1 — Flowers & Floral Welcome */}
           <motion.div className="absolute inset-0 z-10" style={{ opacity: scene1Opacity }}>
+            {/* Back floral layer: rose petal table (gallery-decor.jpg) */}
+            <motion.img
+              src={decorImg}
+              alt="Wedding table with rose petals"
+              className="absolute inset-0 w-full h-full object-cover"
+              style={{ scale: scene1BgScale }}
+            />
+            {/* Front floral layer: pink hydrangea & bokeh (service-decor.jpg) blended over */}
             <motion.img
               src={serviceDecorImg}
               alt="Wedding floral decor with pink roses and bokeh lights"
-              className="absolute inset-0 w-full h-full object-cover"
-              style={{ scale: scene1BgScale }}
+              className="absolute inset-0 w-full h-full object-cover opacity-60 mix-blend-lighten"
+              style={{ scale: scene1FgScale }}
             />
             <div className="absolute inset-0 bg-gradient-to-b from-black/50 via-black/20 to-black/70" />
 
@@ -228,62 +241,49 @@ export function WeddingShowcase() {
               />
             </motion.div>
 
-            {/* Satellite food items */}
+            {/* Satellite food items — all 4 required Indian food assets */}
             <motion.div
               className="absolute"
-              style={{
-                left: "7%",
-                top: "18%",
-                scale: sat0Scale,
-                opacity: sat0Opacity,
-              }}
-            >
-              <img
-                src={dessertImg}
-                alt="Gulab jamun sweet"
-                className="w-28 h-28 object-cover rounded-full border-2 border-gold/50"
-                style={{
-                  filter:
-                    "drop-shadow(0 0 18px rgba(212,175,55,0.5)) brightness(1.1)",
-                }}
-              />
-            </motion.div>
-            <motion.div
-              className="absolute"
-              style={{
-                right: "6%",
-                top: "12%",
-                scale: sat1Scale,
-                opacity: sat1Opacity,
-              }}
+              style={{ left: "6%", top: "16%", scale: sat0Scale, opacity: sat0Opacity }}
             >
               <img
                 src={foodImg}
-                alt="Indian food platter"
+                alt="Indian food spread"
                 className="w-28 h-28 object-cover rounded-full border-2 border-gold/50"
-                style={{
-                  filter:
-                    "drop-shadow(0 0 18px rgba(212,175,55,0.5)) brightness(1.1)",
-                }}
+                style={{ filter: "drop-shadow(0 0 18px rgba(212,175,55,0.5)) brightness(1.1)" }}
               />
             </motion.div>
             <motion.div
               className="absolute"
-              style={{
-                right: "8%",
-                bottom: "18%",
-                scale: sat2Scale,
-                opacity: sat2Opacity,
-              }}
+              style={{ right: "6%", top: "12%", scale: sat1Scale, opacity: sat1Opacity }}
             >
               <img
-                src={decorImg}
-                alt="Royal platter decor"
+                src={sweetsImg}
+                alt="Wedding celebration sweets"
                 className="w-28 h-28 object-cover rounded-full border-2 border-gold/50"
-                style={{
-                  filter:
-                    "drop-shadow(0 0 18px rgba(212,175,55,0.5)) brightness(1.1)",
-                }}
+                style={{ filter: "drop-shadow(0 0 18px rgba(212,175,55,0.5)) brightness(1.1)" }}
+              />
+            </motion.div>
+            <motion.div
+              className="absolute"
+              style={{ right: "8%", bottom: "18%", scale: sat2Scale, opacity: sat2Opacity }}
+            >
+              <img
+                src={jalobiImg}
+                alt="Jalebi and gulab jamun Indian sweets"
+                className="w-28 h-28 object-cover rounded-full border-2 border-gold/50"
+                style={{ filter: "drop-shadow(0 0 18px rgba(212,175,55,0.5)) brightness(1.1)" }}
+              />
+            </motion.div>
+            <motion.div
+              className="absolute"
+              style={{ left: "7%", bottom: "22%", scale: sat3Scale, opacity: sat3Opacity }}
+            >
+              <img
+                src={dessertImg}
+                alt="Gulab jamun Indian dessert"
+                className="w-28 h-28 object-cover rounded-full border-2 border-gold/50"
+                style={{ filter: "drop-shadow(0 0 18px rgba(212,175,55,0.5)) brightness(1.1)" }}
               />
             </motion.div>
 
