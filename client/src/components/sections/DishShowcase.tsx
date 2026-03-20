@@ -69,8 +69,12 @@ export function DishShowcase() {
   const d4Opacity  = useTransform(scrollYProgress, [0.76, 0.82, 0.96, 1.0], [0, 1, 1, 0.9]);
   const d4RotY     = useTransform(scrollYProgress, [0.78, 0.95], [-88, 0]);
   const d4Scale    = useTransform(scrollYProgress, [0.78, 0.95], [0.35, 1]);
+  const d4X        = useTransform(scrollYProgress, [0.78, 0.94], [-180, 0]);
   const d4TextY    = useTransform(scrollYProgress, [0.80, 0.90, 0.96, 1.0], [48, 0, 0, -32]);
   const d4TextOp   = useTransform(scrollYProgress, [0.80, 0.90, 0.96, 0.99], [0, 1, 1, 0]);
+
+  const d1X        = useTransform(scrollYProgress, [0.01, 0.20], [180, 0]);
+  const d2Y        = useTransform(scrollYProgress, [0.28, 0.45], [140, 0]);
 
   const dot1Fill = useTransform(scrollYProgress, (v) => (v < 0.26 ? "#D4AF37" : "transparent"));
   const dot2Fill = useTransform(scrollYProgress, (v) => (v >= 0.26 && v < 0.52 ? "#D4AF37" : "transparent"));
@@ -130,7 +134,7 @@ export function DishShowcase() {
 
             <motion.div
               className="absolute inset-0 flex items-center justify-center"
-              style={{ rotateY: d1RotY, scale: d1Scale, transformStyle: "preserve-3d" }}
+              style={{ rotateY: d1RotY, scale: d1Scale, x: d1X, transformStyle: "preserve-3d" }}
             >
               <div className="relative">
                 <div
@@ -199,7 +203,7 @@ export function DishShowcase() {
 
             <motion.div
               className="absolute inset-0 flex items-center justify-center"
-              style={{ rotateX: d2RotX, scale: d2Scale, transformStyle: "preserve-3d" }}
+              style={{ rotateX: d2RotX, scale: d2Scale, y: d2Y, transformStyle: "preserve-3d" }}
             >
               <div className="relative">
                 <div
@@ -337,7 +341,7 @@ export function DishShowcase() {
 
             <motion.div
               className="absolute inset-0 flex items-center justify-center"
-              style={{ rotateY: d4RotY, scale: d4Scale, transformStyle: "preserve-3d" }}
+              style={{ rotateY: d4RotY, scale: d4Scale, x: d4X, transformStyle: "preserve-3d" }}
             >
               <div className="relative">
                 <div

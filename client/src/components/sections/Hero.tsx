@@ -35,6 +35,31 @@ const mandalaPetals8 = Array.from({ length: 8 }, (_, i) => {
   };
 });
 
+function GatePatternSimple() {
+  return (
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      viewBox="0 0 300 580"
+      className="absolute inset-0 w-full h-full"
+      fill="none"
+      style={{ opacity: 0.18 }}
+    >
+      <rect x="8" y="8" width="284" height="564" stroke="#D4AF37" strokeWidth="1.5" />
+      <rect x="16" y="16" width="268" height="548" stroke="#D4AF37" strokeWidth="0.5" />
+      <path d="M 35 35 L 68 35" stroke="#D4AF37" strokeWidth="1.2" />
+      <path d="M 35 35 L 35 68" stroke="#D4AF37" strokeWidth="1.2" />
+      <path d="M 265 35 L 232 35" stroke="#D4AF37" strokeWidth="1.2" />
+      <path d="M 265 35 L 265 68" stroke="#D4AF37" strokeWidth="1.2" />
+      <path d="M 35 545 L 68 545" stroke="#D4AF37" strokeWidth="1.2" />
+      <path d="M 35 545 L 35 512" stroke="#D4AF37" strokeWidth="1.2" />
+      <path d="M 265 545 L 232 545" stroke="#D4AF37" strokeWidth="1.2" />
+      <path d="M 265 545 L 265 512" stroke="#D4AF37" strokeWidth="1.2" />
+      <circle cx="150" cy="290" r="30" stroke="#D4AF37" strokeWidth="1" />
+      <circle cx="150" cy="290" r="12" stroke="#D4AF37" strokeWidth="0.7" fill="rgba(212,175,55,0.2)" />
+    </svg>
+  );
+}
+
 function GatePattern() {
   return (
     <svg
@@ -326,7 +351,8 @@ export function Hero() {
               backfaceVisibility: "hidden",
             }}
           >
-            <GatePattern />
+            <div className="hidden md:block"><GatePattern /></div>
+            <div className="block md:hidden"><GatePatternSimple /></div>
             <div
               className="absolute right-0 top-0 w-[2.5px] h-full"
               style={{
@@ -374,7 +400,8 @@ export function Hero() {
               backfaceVisibility: "hidden",
             }}
           >
-            <GatePattern />
+            <div className="hidden md:block"><GatePattern /></div>
+            <div className="block md:hidden"><GatePatternSimple /></div>
             <div
               className="absolute left-0 top-0 w-[2.5px] h-full"
               style={{
