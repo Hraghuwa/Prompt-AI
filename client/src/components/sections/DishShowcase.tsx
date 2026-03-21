@@ -4,7 +4,7 @@ import { useRef } from "react";
 import dessertImg from "@/assets/images/indian-desserts-hd.jpg";
 import foodImg    from "@/assets/images/gallery-food.jpg";
 import tableImg   from "@/assets/images/gallery-decor.jpg";
-import jalobiImg  from "@/assets/images/jalebi-gulab-jamun-gallery.jpg";
+import jalobiImg  from "@/assets/images/gallery-sweets.jpg";
 
 const dishes = [
   {

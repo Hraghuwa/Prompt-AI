@@ -341,7 +341,7 @@ export function Hero() {
           style={{ transformOrigin: "left center", transformStyle: "preserve-3d" }}
           initial={{ rotateY: 0 }}
           animate={{ rotateY: gatesOpen ? -115 : 0 }}
-          transition={{ duration: 1.5, ease: [0.22, 0.61, 0.36, 1] }}
+          transition={{ duration: 2.2, ease: [0.22, 0.61, 0.36, 1] }}
         >
           <div
             className="absolute inset-0 overflow-hidden"
@@ -390,7 +390,7 @@ export function Hero() {
           style={{ transformOrigin: "right center", transformStyle: "preserve-3d" }}
           initial={{ rotateY: 0 }}
           animate={{ rotateY: gatesOpen ? 115 : 0 }}
-          transition={{ duration: 1.5, ease: [0.22, 0.61, 0.36, 1] }}
+          transition={{ duration: 2.2, ease: [0.22, 0.61, 0.36, 1] }}
         >
           <div
             className="absolute inset-0 overflow-hidden"
