@@ -6,9 +6,9 @@ import entranceBg from "@/assets/images/gallery-entrance.jpg";
 import logoImg from "@/assets/images/logo.jpg";
 
 const GATE_OPEN_DELAY    = 800;
-const PETAL_START_DELAY  = 1100;
-const LOGO_SHOW_DELAY    = 2300;
-const CONTENT_SHOW_DELAY = 2750;
+const PETAL_START_DELAY  = 1400;
+const LOGO_SHOW_DELAY    = 3800;
+const CONTENT_SHOW_DELAY = 4400;
 
 const petalConfigs = [
   { x: "6%",  size: 8,  drift: 28,  dur: 4.2, delay: 0.0, color: "rgba(220,70,130,0.85)"  },
@@ -341,7 +341,7 @@ export function Hero() {
           style={{ transformOrigin: "left center", transformStyle: "preserve-3d" }}
           initial={{ rotateY: 0 }}
           animate={{ rotateY: gatesOpen ? -115 : 0 }}
-          transition={{ duration: 2.2, ease: [0.22, 0.61, 0.36, 1] }}
+          transition={{ duration: 3.5, ease: [0.22, 0.61, 0.36, 1] }}
         >
           <div
             className="absolute inset-0 overflow-hidden"
@@ -390,7 +390,7 @@ export function Hero() {
           style={{ transformOrigin: "right center", transformStyle: "preserve-3d" }}
           initial={{ rotateY: 0 }}
           animate={{ rotateY: gatesOpen ? 115 : 0 }}
-          transition={{ duration: 2.2, ease: [0.22, 0.61, 0.36, 1] }}
+          transition={{ duration: 3.5, ease: [0.22, 0.61, 0.36, 1] }}
         >
           <div
             className="absolute inset-0 overflow-hidden"
