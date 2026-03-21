@@ -91,8 +91,8 @@ export function DishShowcase() {
 
   return (
     <>
-      {/* Desktop: sticky scroll */}
-      <div ref={containerRef} className="relative hidden md:block" style={{ height: "300vh" }}>
+      {/* Sticky scroll — all screen sizes */}
+      <div ref={containerRef} className="relative" style={{ height: "300vh" }}>
         <div
           className="sticky top-0 h-screen overflow-hidden"
           style={{ background: "#0a0000", perspective: "1200px" }}
@@ -138,7 +138,7 @@ export function DishShowcase() {
             >
               <div className="relative">
                 <div
-                  className="w-72 h-72 lg:w-[22rem] lg:h-[22rem] rounded-full overflow-hidden"
+                  className="w-52 h-52 md:w-72 md:h-72 lg:w-[22rem] lg:h-[22rem] rounded-full overflow-hidden"
                   style={{
                     border: "3px solid rgba(212,175,55,0.65)",
                     boxShadow:
@@ -160,17 +160,17 @@ export function DishShowcase() {
             </motion.div>
 
             <motion.div
-              className="absolute bottom-14 left-0 right-0 text-center px-8"
+              className="absolute bottom-8 md:bottom-14 left-0 right-0 text-center px-6 md:px-8"
               style={{ y: d1TextY, opacity: d1TextOp }}
             >
-              <span className="text-gold uppercase tracking-[0.4em] text-xs mb-3 font-medium block">
+              <span className="text-gold uppercase tracking-[0.4em] text-xs mb-2 md:mb-3 font-medium block">
                 {dishes[0].tag}
               </span>
-              <h2 className="font-serif text-4xl lg:text-5xl font-bold text-white">
+              <h2 className="font-serif text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-white">
                 {dishes[0].title.replace(dishes[0].titleGold, "").trim()}{" "}
                 <span className="text-gold italic">{dishes[0].titleGold}</span>
               </h2>
-              <p className="text-white/65 mt-3 text-base lg:text-lg font-light max-w-xl mx-auto">
+              <p className="text-white/65 mt-2 md:mt-3 text-sm md:text-base lg:text-lg font-light max-w-xs md:max-w-xl mx-auto">
                 {dishes[0].sub}
               </p>
             </motion.div>
@@ -207,7 +207,7 @@ export function DishShowcase() {
             >
               <div className="relative">
                 <div
-                  className="w-72 h-72 lg:w-[22rem] lg:h-[22rem] rounded-full overflow-hidden"
+                  className="w-52 h-52 md:w-72 md:h-72 lg:w-[22rem] lg:h-[22rem] rounded-full overflow-hidden"
                   style={{
                     border: "3px solid rgba(212,175,55,0.65)",
                     boxShadow:
@@ -229,17 +229,17 @@ export function DishShowcase() {
             </motion.div>
 
             <motion.div
-              className="absolute bottom-14 left-0 right-0 text-center px-8"
+              className="absolute bottom-8 md:bottom-14 left-0 right-0 text-center px-6 md:px-8"
               style={{ y: d2TextY, opacity: d2TextOp }}
             >
-              <span className="text-gold uppercase tracking-[0.4em] text-xs mb-3 font-medium block">
+              <span className="text-gold uppercase tracking-[0.4em] text-xs mb-2 md:mb-3 font-medium block">
                 {dishes[1].tag}
               </span>
-              <h2 className="font-serif text-4xl lg:text-5xl font-bold text-white">
+              <h2 className="font-serif text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-white">
                 {dishes[1].title.replace(dishes[1].titleGold, "").trim()}{" "}
                 <span className="text-gold italic">{dishes[1].titleGold}</span>
               </h2>
-              <p className="text-white/65 mt-3 text-base lg:text-lg font-light max-w-xl mx-auto">
+              <p className="text-white/65 mt-2 md:mt-3 text-sm md:text-base lg:text-lg font-light max-w-xs md:max-w-xl mx-auto">
                 {dishes[1].sub}
               </p>
             </motion.div>
@@ -276,7 +276,7 @@ export function DishShowcase() {
             >
               <div className="relative">
                 <div
-                  className="w-72 h-72 lg:w-[22rem] lg:h-[22rem] rounded-full overflow-hidden"
+                  className="w-52 h-52 md:w-72 md:h-72 lg:w-[22rem] lg:h-[22rem] rounded-full overflow-hidden"
                   style={{
                     border: "3px solid rgba(212,175,55,0.65)",
                     boxShadow:
@@ -298,17 +298,17 @@ export function DishShowcase() {
             </motion.div>
 
             <motion.div
-              className="absolute bottom-14 left-0 right-0 text-center px-8"
+              className="absolute bottom-8 md:bottom-14 left-0 right-0 text-center px-6 md:px-8"
               style={{ y: d3TextY, opacity: d3TextOp }}
             >
-              <span className="text-gold uppercase tracking-[0.4em] text-xs mb-3 font-medium block">
+              <span className="text-gold uppercase tracking-[0.4em] text-xs mb-2 md:mb-3 font-medium block">
                 {dishes[2].tag}
               </span>
-              <h2 className="font-serif text-4xl lg:text-5xl font-bold text-white">
+              <h2 className="font-serif text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-white">
                 {dishes[2].title.replace(dishes[2].titleGold, "").trim()}{" "}
                 <span className="text-gold italic">{dishes[2].titleGold}</span>
               </h2>
-              <p className="text-white/65 mt-3 text-base lg:text-lg font-light max-w-xl mx-auto">
+              <p className="text-white/65 mt-2 md:mt-3 text-sm md:text-base lg:text-lg font-light max-w-xs md:max-w-xl mx-auto">
                 {dishes[2].sub}
               </p>
             </motion.div>
@@ -345,7 +345,7 @@ export function DishShowcase() {
             >
               <div className="relative">
                 <div
-                  className="w-72 h-72 lg:w-[22rem] lg:h-[22rem] rounded-full overflow-hidden"
+                  className="w-52 h-52 md:w-72 md:h-72 lg:w-[22rem] lg:h-[22rem] rounded-full overflow-hidden"
                   style={{
                     border: "3px solid rgba(212,175,55,0.65)",
                     boxShadow:
@@ -367,17 +367,17 @@ export function DishShowcase() {
             </motion.div>
 
             <motion.div
-              className="absolute bottom-14 left-0 right-0 text-center px-8"
+              className="absolute bottom-8 md:bottom-14 left-0 right-0 text-center px-6 md:px-8"
               style={{ y: d4TextY, opacity: d4TextOp }}
             >
-              <span className="text-gold uppercase tracking-[0.4em] text-xs mb-3 font-medium block">
+              <span className="text-gold uppercase tracking-[0.4em] text-xs mb-2 md:mb-3 font-medium block">
                 {dishes[3].tag}
               </span>
-              <h2 className="font-serif text-4xl lg:text-5xl font-bold text-white">
+              <h2 className="font-serif text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-white">
                 {dishes[3].title.replace(dishes[3].titleGold, "").trim()}{" "}
                 <span className="text-gold italic">{dishes[3].titleGold}</span>
               </h2>
-              <p className="text-white/65 mt-3 text-base lg:text-lg font-light max-w-xl mx-auto">
+              <p className="text-white/65 mt-2 md:mt-3 text-sm md:text-base lg:text-lg font-light max-w-xs md:max-w-xl mx-auto">
                 {dishes[3].sub}
               </p>
             </motion.div>
@@ -394,42 +394,6 @@ export function DishShowcase() {
             ))}
           </div>
         </div>
-      </div>
-
-      {/* Mobile: sequential cards */}
-      <div className="block md:hidden" style={{ background: "#0a0000" }}>
-        {dishes.map((dish, i) => (
-          <motion.div
-            key={i}
-            className="relative flex flex-col items-center justify-center py-16 px-6 text-center"
-            style={{ minHeight: "80vh" }}
-            initial={{ opacity: 0, y: 48 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, margin: "-60px" }}
-            transition={{ duration: 0.7, delay: 0.1 }}
-          >
-            <div
-              className="w-56 h-56 rounded-full overflow-hidden mb-8"
-              style={{
-                border: "3px solid rgba(212,175,55,0.6)",
-                boxShadow: "0 0 40px rgba(212,175,55,0.4)",
-              }}
-            >
-              <img src={dish.img} alt={dish.alt} className="w-full h-full object-cover" />
-            </div>
-            <span className="text-gold uppercase tracking-[0.35em] text-xs mb-3 font-medium">
-              {dish.tag}
-            </span>
-            <h2 className="font-serif text-3xl font-bold text-white leading-tight mb-3">
-              {dish.title.replace(dish.titleGold, "").trim()}{" "}
-              <span className="text-gold italic">{dish.titleGold}</span>
-            </h2>
-            <p className="text-white/60 text-sm font-light leading-relaxed max-w-xs">{dish.sub}</p>
-            {i < dishes.length - 1 && (
-              <div className="absolute bottom-0 left-1/2 -translate-x-1/2 w-[1px] h-10 bg-gradient-to-b from-gold/30 to-transparent" />
-            )}
-          </motion.div>
-        ))}
       </div>
     </>
   );
